@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="utf-8" />
+    <title>Modern Dining Scene</title>
+    <script src="https://aframe.io/releases/1.4.0/aframe.min.js"></script>
+    <script src="https://unpkg.com/aframe-extras@6.1.1/dist/aframe-extras.min.js"></script>
+  </head>
+  <body>
+    <a-scene background="color: #f5f5f5">
+      <!-- Lighting -->
+      <a-entity light="type: ambient; color: #aaa; intensity: 0.6"></a-entity>
+      <a-entity
+        light="type: directional; color: #fff; intensity: 0.8"
+        position="-5 10 5"
+      ></a-entity>
+
+      <!-- Camera -->
+      <a-entity camera look-controls position="0 1.6 3"></a-entity>
+
+      <!-- Modern Table -->
+      <a-entity id="table" position="0 0.5 0">
+        <!-- Table top -->
+        <a-box
+          position="0 0.4 0"
+          width="2"
+          height="0.05"
+          depth="1.2"
+          color="#2c3e50"
+          roughness="0.3"
+          metalness="0.1"
+        >
+        </a-box>
+
+        <!-- Table legs -->
+        <a-box
+          position="-0.9 0.2 -0.5"
+          width="0.08"
+          height="0.4"
+          depth="0.08"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="0.9 0.2 -0.5"
+          width="0.08"
+          height="0.4"
+          depth="0.08"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="-0.9 0.2 0.5"
+          width="0.08"
+          height="0.4"
+          depth="0.08"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="0.9 0.2 0.5"
+          width="0.08"
+          height="0.4"
+          depth="0.08"
+          color="#34495e"
+        ></a-box>
+      </a-entity>
+
+      <!-- Front Left Chair (facing the table) -->
+      <a-entity id="chair-front-left" position="-0.6 0 -0.8" rotation="0 180 0">
+        <!-- Seat -->
+        <a-box
+          position="0 0.25 0"
+          width="0.5"
+          height="0.05"
+          depth="0.5"
+          color="#e74c3c"
+          roughness="0.4"
+        >
+        </a-box>
+
+        <!-- Backrest -->
+        <a-box
+          position="0 0.55 0.225"
+          width="0.5"
+          height="0.5"
+          depth="0.05"
+          color="#c0392b"
+          roughness="0.4"
+        >
+        </a-box>
+
+        <!-- Legs -->
+        <a-box
+          position="-0.225 0.125 -0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="0.225 0.125 -0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="-0.225 0.125 0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="0.225 0.125 0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+      </a-entity>
+
+      <!-- Front Right Chair (facing the table) -->
+      <a-entity id="chair-front-right" position="0.6 0 -0.8" rotation="0 180 0">
+        <!-- Seat -->
+        <a-box
+          position="0 0.25 0"
+          width="0.5"
+          height="0.05"
+          depth="0.5"
+          color="#e74c3c"
+          roughness="0.4"
+        >
+        </a-box>
+
+        <!-- Backrest -->
+        <a-box
+          position="0 0.55 0.225"
+          width="0.5"
+          height="0.5"
+          depth="0.05"
+          color="#c0392b"
+          roughness="0.4"
+        >
+        </a-box>
+        <!-- Legs -->
+        <a-box
+          position="-0.225 0.125 -0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="0.225 0.125 -0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="-0.225 0.125 0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="0.225 0.125 0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+      </a-entity>
+
+      <!-- Back Left Chair (facing the table) -->
+      <a-entity id="chair-back-left" position="-0.6 0 0.8" rotation="0 0 0">
+        <!-- Seat -->
+        <a-box
+          position="0 0.25 0"
+          width="0.5"
+          height="0.05"
+          depth="0.5"
+          color="#e74c3c"
+          roughness="0.4"
+        >
+        </a-box>
+
+        <!-- Backrest -->
+        <a-box
+          position="0 0.55 0.225"
+          width="0.5"
+          height="0.5"
+          depth="0.05"
+          color="#c0392b"
+          roughness="0.4"
+        >
+        </a-box>
+
+        <!-- Legs -->
+        <a-box
+          position="-0.225 0.125 -0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="0.225 0.125 -0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="-0.225 0.125 0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="0.225 0.125 0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+      </a-entity>
+
+      <!-- Back Right Chair (facing the table) -->
+      <a-entity id="chair-back-right" position="0.6 0 0.8" rotation="0 0 0">
+        <!-- Seat -->
+        <a-box
+          position="0 0.25 0"
+          width="0.5"
+          height="0.05"
+          depth="0.5"
+          color="#e74c3c"
+          roughness="0.4"
+        >
+        </a-box>
+
+        <!-- Backrest -->
+        <a-box
+          position="0 0.55 0.225"
+          width="0.5"
+          height="0.5"
+          depth="0.05"
+          color="#c0392b"
+          roughness="0.4"
+        >
+        </a-box>
+
+        <!-- Legs -->
+        <a-box
+          position="-0.225 0.125 -0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="0.225 0.125 -0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="-0.225 0.125 0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+        <a-box
+          position="0.225 0.125 0.225"
+          width="0.05"
+          height="0.25"
+          depth="0.05"
+          color="#34495e"
+        ></a-box>
+      </a-entity>
+
+      <!-- Milo Tin (on table) -->
+      <a-entity id="milo-tin" position="-0.5 0.85 0">
+        <a-cylinder
+          position="0 0.1 0"
+          radius="0.08"
+          height="0.4"
+          color="#8B4513"
+          metalness="0.3"
+          roughness="0.2"
+        >
+        </a-cylinder>
+        <!-- Milo Label -->
+        <a-cylinder
+          position="0 0.2 0"
+          radius="0.081"
+          height="0.04"
+          color="#FFD700"
+          metalness="0.2"
+        >
+        </a-cylinder>
+        <!-- Lid -->
+        <a-cylinder
+          position="0 0.21 0"
+          radius="0.09"
+          height="0.02"
+          color="#D2691E"
+          metalness="0.4"
+        >
+        </a-cylinder>
+      </a-entity>
+      <!-- Milk Tin (on table) -->
+      <a-entity id="milk-tin" position="0.5 0.85 0">
+        <a-cylinder
+          position="0 0.1 0"
+          radius="0.08"
+          height="0.2"
+          color="#FFFFFF"
+          metalness="0.4"
+          roughness="0.1"
+        >
+        </a-cylinder>
+        <!-- Red Stripe -->
+        <a-cylinder
+          position="0 0.15 0"
+          radius="0.081"
+          height="0.06"
+          color="#FF0000"
+          metalness="0.3"
+        >
+        </a-cylinder>
+        <!-- Blue Stripe -->
+        <a-cylinder
+          position="0 0.22 0"
+          radius="0.081"
+          height="0.04"
+          color="#0000FF"
+          metalness="0.3"
+        >
+        </a-cylinder>
+        <!-- Lid -->
+        <a-cylinder
+          position="0 0.21 0"
+          radius="0.09"
+          height="0.02"
+          color="#C0C0C0"
+          metalness="0.8"
+        >
+        </a-cylinder>
+      </a-entity>
+
+      <!-- First Cup (on table) -->
+      <a-entity id="cup-1" position="-0.2 0.85 0">
+        <a-cylinder
+          position="0 0.05 0"
+          radius="0.06"
+          height="0.3"
+          color="#3498db"
+          metalness="0.7"
+          roughness="0.1"
+        >
+        </a-cylinder>
+        <!-- Cup interior -->
+        <a-cylinder
+          position="0 0.055 0"
+          radius="0.055"
+          height="0.095"
+          color="#2980b9"
+          metalness="0.6"
+        >
+        </a-cylinder>
+        <!-- Handle -->
+        <a-torus
+          position="0.08 0.08 0"
+          radius="0.04"
+          radius-tubular="0.01"
+          arc="180"
+          color="#3498db"
+          rotation="0 0 90"
+          metalness="0.7"
+        >
+        </a-torus>
+      </a-entity>
+
+      <!-- Second Cup (on table) -->
+      <a-entity id="cup-2" position="0.2 0.85 0">
+        <a-cylinder
+          position="0 0.05 0"
+          radius="0.06"
+          height="0.3"
+          color="#2ecc71"
+          metalness="0.7"
+          roughness="0.1"
+        >
+        </a-cylinder>
+        <!-- Cup interior -->
+        <a-cylinder
+          position="0 0.055 0"
+          radius="0.055"
+          height="0.095"
+          color="#27ae60"
+          metalness="0.6"
+        >
+        </a-cylinder>
+        <!-- Handle -->
+        <a-torus
+          position="0.08 0.08 0"
+          radius="0.04"
+          radius-tubular="0.01"
+          arc="180"
+          color="#2ecc71"
+          rotation="0 0 90"
+          metalness="0.7"
+        >
+        </a-torus>
+      </a-entity>
+
+      <!-- Floor -->
+      <a-plane
+        position="0 0 0"
+        rotation="-90 0 0"
+        width="10"
+        height="10"
+        color="#ecf0f1"
+        roughness="0.8"
+      >
+      </a-plane>
+
+      <!-- Background wall -->
+      <a-plane
+        position="0 2 -5"
+        width="10"
+        height="4"
+        color="#ffffff"
+        roughness="0.6"
+      >
+      </a-plane>
+
+      <!-- Instructions -->
+      <a-text
+        value="Modern Dining Scene\nUse mouse to look around\nWASD to move"
+        position="-1.5 2 -3"
+        color="#7f8c8d"
+        align="center"
+        width="3"
+      >
+      </a-text>
+    </a-scene>
+
+    <style>
+      body {
+        margin: 0;
+        padding: 0;
+        overflow: hidden;
+        font-family: Arial, sans-serif;
+      }
+    </style>
+  </body>
+</html>
